@@ -2,7 +2,7 @@
 
 Events:
 ```
-on firework explode: #Called when a firework explodes.
+on firework explode: //Called when a firework explodes.
 
 on shear: //Called when a sheep gets sheared.
 
@@ -21,6 +21,12 @@ on (server|console) command: //Called when a command gets executed from console.
 on exp[erience] change: //Called when a player gains EXP.
 
 
+
 **Jobsreborn:**
 
+on job join: //Called when a player joins a job.
+
+on job leave: //Called when a player leaves a job.
+
+on job payment: //Called when a player receives a job payment.
 ```
