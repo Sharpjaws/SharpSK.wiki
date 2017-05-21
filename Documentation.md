@@ -3,13 +3,21 @@
 Events:
 ```
 on firework explode: //Called when a firework explodes.
+
 on shear: //Called when a sheep gets sheared.
+
 on transfer: //Called when a item gets transferred from for example a hopper to a chest.
+
 on [hopper] pickup: //Called when a hopper picks up a item.
+
 [sharpsk] on (armor|armour) equip: //Called when a player equips a armor piece.
+
 [sharpsk] on (armor|armour) unequip: //Called when a player unequips a armor piece.
+
 on enderman teleport: //Called when a enderman teleports.
+
 on (server|console) command: //Called when a command gets executed from console.
+
 on exp[erience] change: //Called when a player gains EXP.
 
 
