@@ -2,7 +2,7 @@
 
 Events:
 ```
-on firework explode: //Called when a firework explodes.
+on firework explode: #Called when a firework explodes.
 
 on shear: //Called when a sheep gets sheared.
 
