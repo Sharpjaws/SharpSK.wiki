@@ -31,6 +31,7 @@ on job levelup; //Called when a player levels up on their job.
 on job payment: //Called when a player receives a job payment.
 
 
+
 **mcMMO:**
 
 on [sharpsk] [mcmmo] skill level[ ]up: //Called when a mcmmo skill levels up.
@@ -44,4 +45,19 @@ on [sharpsk] [mcmmo] ability deactivate: //Called when a ability activates.
 on [sharpsk] [mcmmo] party chat: //Called when a message gets send in party chat.
 
 on [sharpsk] [mcmmo] player exp[erience] gain: //Called when a player gets mcmmo experience.
+
+
+
+**AuthmeReloaded:**
+
+on authme debug: //Useless for normal users. Called when authme enters debug mode?(or when a debug message is made).
+
+on authme login: //Called when a player logs in.
+
+on authme logout: //Called when a player logs out.
+
+on authme teleport: //Called when a player teleports with authme.
+
+on authme inventory restore: //Called when authme restores a player's inventory.
+
 ```
