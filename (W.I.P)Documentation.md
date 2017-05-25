@@ -35,7 +35,8 @@ on job payment: //Called when a player receives a job payment.
 
 **mcMMO:**
 
-on [sharpsk] [mcmmo] skill level[ ]up: /Called when a mcmmo skill gets leveled up.
+on [sharpsk] [mcmmo] skill level[ ]up: //Called when a mcmmo skill levels up.
+on [sharpsk] [mcmmo] party level[ ]up: //Called whena mcmmo party levels up
 
 
 
