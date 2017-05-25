@@ -1,5 +1,3 @@
-**All the syntaxes of sharpsk:**
-
 # **Events:**
 ```
 on firework explode: //Called when a firework explodes.
