@@ -28,5 +28,15 @@ on job join: //Called when a player joins a job.
 
 on job leave: //Called when a player leaves a job.
 
+on job levelup; //Called when a player levels up on their job.
+
 on job payment: //Called when a player receives a job payment.
+
+
+**mcMMO:**
+
+on [sharpsk] [mcmmo] skill level[ ]up: /Called when a mcmmo skill gets leveled up.
+
+
+
 ```
