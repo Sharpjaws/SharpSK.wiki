@@ -1,6 +1,6 @@
 **All the syntaxes of sharpsk:**
 
-**Events:**
+# **Events:**
 ```
 on firework explode: //Called when a firework explodes.
 
@@ -46,9 +46,4 @@ on [sharpsk] [mcmmo] ability deactivate: //Called when a ability activates.
 on [sharpsk] [mcmmo] party chat: //Called when a message gets send in party chat.
 
 on [sharpsk] [mcmmo] player exp[erience] gain: //Called when a player gets mcmmo experience.
-
-
-
-
-
 ```
