@@ -1,11 +1,12 @@
-# **Variable-less Timers**
+# **A revolutionary replacement for variable-based timers**
 Introduced since 1.6.1B
 
 
 **Introduction:**
-With variable-less timers you don't need to store variables for timers in the skript database.
-Instead the timers are actually temporarily running threads handled by Java itself. 
-You can create as many timers as you want, but  way too many timers running at the same time may actually crash/lag your server depending on strong the CPU is.
+For SharpSK's Variable-less timers you don't need to store variables for all of your timer variables in the skript database. This saves alot of work and it prevents alot of code cluttering from setting up complex timer variable systems.
+
+Instead sharpsk's timers are actually temporarily running threads handled by Java. 
+You can create as many timers as you want, Just be careful not to create too many as this could possibly lag out your server depending on how much your computer/server can handle. It's important to not create timers you are not going to need in your scripts.
 
 **Creating Timers:**
 To create a timer we do this:
