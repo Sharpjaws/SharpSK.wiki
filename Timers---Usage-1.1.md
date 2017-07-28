@@ -2,10 +2,12 @@
 Introduced since 1.6.1B
 
 **Quickbar:**
-1.1.2 Introduction
-1.1.3 Creating Timers
-1.1.4 Stopping Timers
-1.1.5 Pausing/Resuming Timers
+<ol>
+<li>Introduction</li>
+<li>Creating Timers</li>
+<li>Stopping Timers<l/i>
+<li>Pausing/Resuming Timers</li>
+</ol>
 
 
 # **Introduction:**
