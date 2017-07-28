@@ -9,3 +9,10 @@
    <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Conditions">Conditions</a></li>
 </ul>
 </details>
+<details>
+<summary><strong>Usage</strong></summary>
+ <ul>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Timers">Timers</a></li>
+ 
+</ul>
+</details>
