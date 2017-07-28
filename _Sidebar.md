@@ -1,6 +1,6 @@
 # SharpSK
 <details>
-### <summary>Documentation</summary>
+<summary><strong>Documentation</strong></summary>
  <ul>
    <li><a href="#">Events</a></li>
    <li><a href="#">Effects</a></li>
