@@ -3,7 +3,7 @@ Introduced since 1.6.1B
 
 **Quickbar:**
 <ol>
-<li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Events">Introduction</a></li>
+<li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Timers---Usage-1.1#introduction">Introduction</a></li>
 <li>Creating Timers</li>
 <li>Stopping Timers<l/i>
 <li>Pausing/Resuming Timers</li>
