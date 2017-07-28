@@ -32,7 +32,13 @@ Use this to stop a timer:
 ```stop timer %string%```
 
 
-# **Pausing Timers (since 1.6.2.1):**
-Not only can you create and stop timers its also possible to temporarily pause them
+# **Pausing/Resuming Timers (since 1.6.2.1):**
+Not only can you create and stop timers its also possible to temporarily pause and resume them. This is very useful if you need to temporarily put a timer on hold or you need a delay a timer for resuming later on. Keep in mind that pausing a timer does not actually mean that you stopped a timer completely. It's basically the same as putting a timer inside a waiting queue for use later. 
+
+This can be done by the following syntaxes:
+```
+pause timer %string%
+resume timer %string%
+```
 
 
