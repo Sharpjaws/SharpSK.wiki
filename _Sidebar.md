@@ -12,6 +12,7 @@
 <details>
 <summary><strong>Usage</strong></summary>
  <ul>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Commands"</a>Commands</li>
    <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Timers---Usage-1.1"</a>Timers</li>
  <ul>
     <li>Tick Timers</li>
