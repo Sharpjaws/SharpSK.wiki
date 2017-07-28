@@ -8,7 +8,7 @@ Instead the timers are actually temporarily running threads handled by Java itse
 You can create as many timers as you want, but  way too many timers running at the same time may actually crash/lag your server depending on strong the CPU is.
 
 **Creating Timers:**
-To create a timer we start off with this:
+To create a timer we do this:
 ```create timer "testtimer" for 30 seconds```
 
 This will create a timer instance that is now active and running in the background.
