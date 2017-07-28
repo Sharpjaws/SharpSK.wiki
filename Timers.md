@@ -10,5 +10,6 @@ You can create as many timers as you want, but  way too many timers running at t
 **Creating Timers:**
 To create a timer we start off with this:
 ```create timer "testtimer" for 30 seconds```
+
 This will create a timer instance that is now active and running in the background.
 You can have multiple instances running at the same time but you can't create a timer with the same name twice. This is intentional and its purpose is to avoid confusion or possible bugs in the timer system.
