@@ -18,7 +18,7 @@ You can have multiple instances running at the same time but you can't create a 
 Now that we have timer runnning we can now interact with it with these 2 events:
 ```
 on timer tick:
-In the timer tick event we can use **event-time**(Since 1.6.2.1)/**event-number** to get the amount of time left on a timer. **event-string** can also be used here to get the timer's name.
+In the timer tick event we can use event-time(Since 1.6.2.1)/event-number to get the amount of time left on a timer. event-string can also be used here to get the timer's name.
 
 on timer complete:
 We can also use **event-string** to get the timer's name in a timer complete event so we can track which timer is finished counting.
