@@ -13,6 +13,8 @@
 <summary><strong>Usage</strong></summary>
  <ul>
    <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Timers">Timers</a></li>
- 
+ <ul>
+    <li>Tick Timers</li>
+    </ul>
 </ul>
 </details>
