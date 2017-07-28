@@ -1,6 +1,6 @@
 # SharpSK
 <details>
-<summary>### Documentation</summary>
+### <summary>Documentation</summary>
 * Events
 * Effects
 * Expressions
