@@ -1,4 +1,4 @@
-# **A revolutionary replacement for variable-based timers**
+### **A revolutionary replacement for variable-based timers**
 Introduced since 1.6.1B
 
 
