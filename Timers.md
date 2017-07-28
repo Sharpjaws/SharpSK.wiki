@@ -2,13 +2,13 @@
 Introduced since 1.6.1B
 
 
-**Introduction:**
+# **Introduction:**
 For SharpSK's Variable-less timers you don't need to store variables for all of your timer variables in the skript database. This saves alot of work and it prevents alot of code cluttering from setting up complex timer variable systems.
 
 Instead sharpsk's timers are actually temporarily running threads handled by Java. 
 You can create as many timers as you want, Just be careful not to create too many as this could possibly lag out your server depending on how much your computer/server can handle. It's important to not create timers you are not going to need in your scripts.
 
-**Creating Timers:**
+# **Creating Timers:**
 To create a timer we do this:
 ```create timer "testtimer" for 30 seconds```
 
