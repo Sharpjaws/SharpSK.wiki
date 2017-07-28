@@ -1,10 +1,11 @@
 All SharpSK syntaxes:
 
 Core:
-* Events
+* [Events](https://github.com/Sharpjaws/SharpSK/wiki/(W.I.P)Documentation#events)
 * Expressions
 * Effects
 * Conditions
+
 
 # **Events:**
 ```
