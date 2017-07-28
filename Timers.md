@@ -9,7 +9,7 @@ Instead sharpsk's timers are actually temporarily running background threads han
 You can create as many timers as you want, Just be careful not to create too many as this could possibly lag out your server depending on how much your computer/server can handle. It's important to not create timers you are not going to need in your scripts.
 
 # **Creating Timers:**
-To create a timer we do this:
+To create a timer you can simply do this:
 ```create timer "testtimer" for 30 seconds```
 
 This will create a timer instance that is now active and running in the background.
