@@ -26,6 +26,22 @@ We can also use event-string to get the timer's name in a timer complete event s
 ```
 
 The timer will call the **timer tick event** every time once a second has passed. We can use this to make something like a minigame countdown or something else. The **timer complete event** will trigger once the timer has finished its countdown. After it hits the timer complete event it is no longer active and you can no longer interact with it.
+
+If you need the time of a timer outside of the events we can use this expression to get the time:
+```
+time of timer %string%
+```
+This will get the remaining time of a timer.
+
+If you forgot which timers you had active or running you can always get a list of them with this expression:
+```
+[(the|all)] [of] [the] [running] timers
+Example:
+
+broadcast "%all running timers%"
+
+```
+
 # **Stopping Timers:**
 Its possible to stop timers when you really need it without waiting for the countdown to finish, this is also called a **force-stop**. If you do this the **timer complete event** will not trigger as it has been purposely stopped.
 Use this to stop a timer:
