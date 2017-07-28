@@ -1,8 +1,8 @@
 # SharpSK
 <details>
 ### <summary>Documentation</summary>
-* Events
-* Effects
-* Expressions
-* Conditions
+ <option>Events</option>
+ <option>Effects</option>
+ <option>Expressions</option>
+ <option>Conditions</option>
 </details>
