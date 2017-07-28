@@ -1,3 +1,11 @@
+All SharpSK syntaxes:
+
+Core:
+* Events
+* Expressions
+* Effects
+* Conditions
+
 # **Events:**
 ```
 on firework explode: //Called when a firework explodes.
