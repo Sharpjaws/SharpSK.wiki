@@ -1,6 +1,12 @@
 ### **A revolutionary replacement for variable-based timers**
 Introduced since 1.6.1B
 
+**Quickbar:**
+1.1.2 Introduction
+1.1.3 Creating Timers
+1.1.4 Stopping Timers
+1.1.5 Pausing/Resuming Timers
+
 
 # **Introduction:**
 For SharpSK's Variable-less timers you don't need to store variables for all of your timer variables in the skript database. This saves alot of work and it prevents alot of code cluttering from setting up complex timer variable systems.
