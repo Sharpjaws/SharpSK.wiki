@@ -16,6 +16,8 @@ on enderman teleport: //Called when a enderman teleports.
 
 on (server|console) command: //Called when a command gets executed from console.
 
+on (remote|rcon) (server|console) command: //Called when a command gets executed from a remote location.
+
 on exp[erience] change: //Called when a player gains EXP.
 
 on timer tick: //Called when a second/tick passes on a timer instance
