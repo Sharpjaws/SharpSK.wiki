@@ -1,4 +1,4 @@
-# SharpSK's Core
+# SharpSK's Core Effects":
 ```
 open [brewer|hopper] inventory to %player% [with name %-string%] //Opens up a brewer/hopper inventory to a player
 
