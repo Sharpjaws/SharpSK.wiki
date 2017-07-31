@@ -7,6 +7,12 @@
    <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Effects">Effects</a></li>
    <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Expressions">Expressions</a></li>
    <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Conditions">Conditions</a></li>
+ <ul>
+   <li><a href="">PermissionsEx</a></li>
+   <li><a href="">LuckPerms</a></li>
+   <li><a href="">Kingdoms</a></li>
+   <li><a href="">Jobsreborn</a></li>
+</ul>
 </ul>
 </details>
 <details>
