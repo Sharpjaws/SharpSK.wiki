@@ -11,9 +11,33 @@
 <summary><strong>Hooks</strong></summary>
  <ul>
    <li><a href="">PermissionsEx</a></li>
+<ul>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Events">Events</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Effects">Effects</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Expressions">Expressions</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Conditions">Conditions</a></li>
+</ul>
    <li><a href="">LuckPerms</a></li>
+<ul>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Events">Events</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Effects">Effects</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Expressions">Expressions</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Conditions">Conditions</a></li>
+</ul>
    <li><a href="">Kingdoms</a></li>
+<ul>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Events">Events</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Effects">Effects</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Expressions">Expressions</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Conditions">Conditions</a></li>
+</ul>
    <li><a href="">Jobsreborn</a></li>
+<ul>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Events">Events</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Effects">Effects</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Expressions">Expressions</a></li>
+   <li><a href="https://github.com/Sharpjaws/SharpSK/wiki/Conditions">Conditions</a></li>
+</ul>
 </ul>
 </details>
 </ul>
